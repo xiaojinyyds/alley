@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic-settings
+oss2
+python-dotenv
+alibabacloud_oss_v2
+redis
+aiosmtplib

@@ -1,0 +1,344 @@
+# ============================================
+# 西南科技大学试卷收录系统 - Git 忽略配置
+# ============================================
+
+# ==================== 敏感信息 ====================
+# 环境变量文件（包含数据库密码、API密钥等）
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+backend/.env
+frontend/.env
+
+# 配置文件备份
+*.env.backup
+*.env.bak
+
+# ==================== Python 后端 ====================
+# 字节码文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+backend/venv/
+backend/env/
+
+# Python 分发/打包
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# 单元测试/覆盖率
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# ==================== Node.js 前端 ====================
+# 依赖目录
+node_modules/
+frontend/node_modules/
+jspm_packages/
+
+# 构建输出
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# 日志文件
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# 运行时数据
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# 测试覆盖率
+coverage
+*.lcov
+.nyc_output
+
+# 缓存文件
+.npm
+.eslintcache
+.node_repl_history
+.yarn-integrity
+.yarn
+.cache
+.parcel-cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# TypeScript
+*.tsbuildinfo
+
+# 打包文件
+*.tgz
+
+# Next.js
+.next
+out
+
+# Nuxt.js
+.nuxt
+
+# Gatsby
+.cache/
+
+# Vuepress
+.vuepress/dist
+
+# Serverless
+.serverless/
+
+# FuseBox
+.fusebox/
+
+# DynamoDB Local
+.dynamodb/
+
+# TernJS
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# ==================== 数据库 ====================
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 数据库备份
+*.sql.backup
+*.sql.bak
+*.dump
+
+# MySQL 数据目录
+mysql-data/
+data/
+
+# ==================== 上传文件 ====================
+# 用户上传的文件（应该存储在 OSS，不要提交到 Git）
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/
+files/
+media/
+
+# ==================== IDE 和编辑器 ====================
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# PyCharm
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ==================== 操作系统 ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==================== 临时文件 ====================
+# 备份文件
+*.bak
+*.backup
+*.tmp
+*.temp
+*.old
+*.orig
+
+# 压缩文件（如果是临时的）
+# *.zip
+# *.tar.gz
+# *.rar
+
+# ==================== 项目特定 ====================
+# 测试数据
+backend/test.json
+backend/test_*.py
+test_data/
+
+# 文档草稿
+*.draft.md
+NOTES.md
+TODO.md
+
+# 本地配置
+local_settings.py
+config.local.js
+
+# 证书和密钥文件
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+
+# 阿里云 OSS 相关（如果有本地缓存）
+.oss/
+
+# Redis 持久化文件
+dump.rdb
+appendonly.aof
+
+# 日志目录
+logs/
+*.log.*
+
+# 性能分析文件
+*.prof
+
+# ==================== 示例文件保留 ====================
+# 保留示例配置文件
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# ==================== Git 相关 ====================
+# Git 合并冲突文件
+*.orig
+*.BACKUP.*
+*.BASE.*
+*.LOCAL.*
+*.REMOTE.*
+*_BACKUP_*.txt
+*_BASE_*.txt
+*_LOCAL_*.txt
+*_REMOTE_*.txt
